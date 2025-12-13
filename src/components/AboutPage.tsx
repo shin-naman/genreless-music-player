@@ -9,13 +9,12 @@ export default function AboutPage() {
       <div className="mb-12 bg-[#F9F6F1] rounded-3xl p-10 border border-[#4A403A]/10">
         <div className="flex flex-col md:flex-row gap-8 items-start mb-8">
          <div className="w-32 h-32 rounded-2xl border border-[#4A403A]/20 overflow-hidden flex-shrink-0">
-  <img
-    src="/me.png" // or "/images/me.png" if you put it in a subfolder
-    alt="Photo of the creator"
-    className="w-full h-full object-cover"
-  />
-</div>
-
+          <img
+            src="https://cdn.discordapp.com/attachments/755166996831928421/1449186444827693149/me.png?ex=693dfb8d&is=693caa0d&hm=a801fc6f66d98f96ff2f010cf38e6e376dadef5021a69d204b43f58163e86c55&"
+            alt="Photo of the creator"
+            className="w-full h-full object-cover"
+            />
+        </div>
           <div className="flex-1">
             <h2 className="text-[#4A403A] mb-4">
               Why I Built This
