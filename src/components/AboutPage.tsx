@@ -8,11 +8,14 @@ export default function AboutPage() {
       {/* Personal Reflection */}
       <div className="mb-12 bg-[#F9F6F1] rounded-3xl p-10 border border-[#4A403A]/10">
         <div className="flex flex-col md:flex-row gap-8 items-start mb-8">
-          <div className="w-32 h-32 rounded-2xl bg-[#D4C4B0] border border-[#4A403A]/20 flex items-center justify-center flex-shrink-0">
-            <span className="text-[#4A403A]/60 text-sm text-center px-4">
-              Creator photo
-            </span>
-          </div>
+         <div className="w-32 h-32 rounded-2xl border border-[#4A403A]/20 overflow-hidden flex-shrink-0">
+  <img
+    src="/me.png" // or "/images/me.png" if you put it in a subfolder
+    alt="Photo of the creator"
+    className="w-full h-full object-cover"
+  />
+</div>
+
           <div className="flex-1">
             <h2 className="text-[#4A403A] mb-4">
               Why I Built This
